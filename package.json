@@ -1,0 +1,13 @@
+{
+  "name": "automata-lab",
+  "private": true,
+  "type": "module",
+  "description": "Guided course and lab for finite automata (DFA, NFA, GNFA, regular expressions)",
+  "devDependencies": {
+    "cf": "^1.0.0-rc.7",
+    "wrangler": "^4.171.0"
+  },
+  "scripts": {
+    "deploy": "cf deploy"
+  }
+}
